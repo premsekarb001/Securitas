@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboards | Securitaz System</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                Securitaz System
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="dashboards.html">Dashboards</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- PAGE BANNER -->
+
+    <section class="page-banner">
+
+        <h1>Security Dashboard</h1>
+
+        <p>
+            Real Time Monitoring System
+        </p>
+
+    </section>
+
+    <!-- DASHBOARD -->
+
+    <section class="dashboard-section">
+
+        <!-- LIVE CLOCK -->
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <h2>Live Time</h2>
+
+            <h3 id="liveClock">
+                00:00:00
+            </h3>
+
+        </div>
+
+        <!-- CAMERA STATUS -->
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-camera"></i>
+
+            <h2>Camera Status</h2>
+
+            <p id="cameraStatus">
+                Active
+            </p>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill"
+                id="cameraProgress"></div>
+
+            </div>
+
+        </div>
+
+        <!-- DOOR LOCK -->
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-lock"></i>
+
+            <h2>Door Lock Status</h2>
+
+            <p id="lockStatus">
+                Locked
+            </p>
+
+            <button id="toggleLockBtn">
+
+                Unlock Door
+
+            </button>
+
+        </div>
+
+        <!-- TEMPERATURE -->
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-temperature-high"></i>
+
+            <h2>Temperature</h2>
+
+            <h3 id="temperature">
+                28°C
+            </h3>
+
+        </div>
+
+        <!-- SECURITY ALERT -->
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+            <h2>Security Alerts</h2>
+
+            <ul id="alertList">
+
+                <li>All systems operating normally.</li>
+
+            </ul>
+
+        </div>
+
+        <!-- SYSTEM HEALTH -->
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h2>System Health</h2>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill health-fill">
+                    95%
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Securitaz System | All Rights Reserved
+        </p>
+
+    </footer>
+
+    <!-- JS -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

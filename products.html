@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Products | Securitaz System</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                Securitaz System
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="dashboards.html">Dashboards</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- PAGE BANNER -->
+
+    <section class="page-banner">
+
+        <h1>Our Products</h1>
+
+        <p>
+            AI Powered Smart Security Devices
+        </p>
+
+    </section>
+
+    <!-- SEARCH & FILTER -->
+
+    <section class="product-controls">
+
+        <input type="text"
+        id="searchInput"
+        placeholder="Search products...">
+
+        <select id="filterSelect">
+
+            <option value="all">All Products</option>
+
+            <option value="camera">CCTV Camera</option>
+
+            <option value="sensor">Smart Sensor</option>
+
+            <option value="alarm">Alarm Device</option>
+
+            <option value="access">Access Control</option>
+
+        </select>
+
+        <div class="cart-box">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            Cart:
+            <span id="cartCount">0</span>
+
+        </div>
+
+    </section>
+
+    <!-- PRODUCTS -->
+
+    <section class="products-section" id="productsContainer">
+
+        <!-- PRODUCT 1 -->
+
+        <div class="product-card" data-category="camera">
+
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1470&auto=format&fit=crop">
+
+            <h2>HD CCTV Camera</h2>
+
+            <p>AI surveillance camera system.</p>
+
+            <button class="cart-btn">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- PRODUCT 2 -->
+
+        <div class="product-card" data-category="sensor">
+
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?q=80&w=1470&auto=format&fit=crop">
+
+            <h2>Smart Motion Sensor</h2>
+
+            <p>Advanced motion detection system.</p>
+
+            <button class="cart-btn">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- PRODUCT 3 -->
+
+        <div class="product-card" data-category="alarm">
+
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1374&auto=format&fit=crop">
+
+            <h2>Fire Alarm Device</h2>
+
+            <p>Emergency smoke alert system.</p>
+
+            <button class="cart-btn">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- PRODUCT 4 -->
+
+        <div class="product-card" data-category="access">
+
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1470&auto=format&fit=crop">
+
+            <h2>Biometric Access Control</h2>
+
+            <p>Fingerprint security access system.</p>
+
+            <button class="cart-btn">
+                Add To Cart
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Securitaz System | All Rights Reserved
+        </p>
+
+    </footer>
+
+    <!-- JS -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
